@@ -1,0 +1,14 @@
+﻿Analyzing Absences log...                                       
+
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:105:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:444:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:481:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:512:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:535:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:544:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:751:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:788:7 - avoid_print
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\services\excel_service.dart:804:13 - deprecated_member_use
+   info - 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\services\excel_service.dart:804:19 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\excel_service.dart:808:7 - avoid_print
+
